@@ -1,17 +1,17 @@
-# TypeScript 全栈学习课程
+# java2ts
 
-> 面向有经验的 Java 工程师，从零掌握 TypeScript 全栈开发
+**Java 工程师的 TypeScript 全栈转型指南**
 
-## 为什么做这个课程
+语法上手很快，但真正的挑战在于**思维方式的转变**：结构化类型 vs 名义类型、单线程异步 vs 多线程、函数式优先 vs 面向对象。
 
-作为 Java 工程师转向 TypeScript，语法上手很快，但真正的挑战在于**思维方式的转变**：结构化类型、单线程异步模型、函数式编程范式。这套课程专门针对这些差异设计，每个概念都有 Java 对比，帮你用最短时间建立正确的心智模型。
+这个仓库帮你用 Java 的视角理解 TypeScript，用最短时间完成从 Spring Boot 到 Node.js 全栈的切换。
 
-## 课程特色
+## 特色
 
-- **Java 视角切入** — 每个知识点都有 Spring Boot / JPA / Maven 等价对比
-- **理论 + 实战结合** — 21 篇教程文档 + 21 个渐进式项目
-- **代码骨架 + 参考答案** — 每个项目提供 TODO 骨架和完整实现
-- **从工具到全栈** — 覆盖 CLI 工具、后端 API、前端 React、工程化
+- **Java 对照学习** — Spring Boot / JPA / Maven 每个都有等价对比
+- **21 个渐进式项目** — 从 CLI 小工具到全栈应用，每个都能跑
+- **骨架 + 答案** — `index.ts` 写 TODO，`solution.ts` 看参考
+- **全栈覆盖** — CLI 工具、Express API、React 前端、Docker 部署
 
 ## 目录结构
 
@@ -209,3 +209,7 @@ projects/xx-project-name/
 ## License
 
 MIT
+
+---
+
+> **java2ts** — 从 Java 到 TypeScript，不只是换个语言，而是换个思维方式。
