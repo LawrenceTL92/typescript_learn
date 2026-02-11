@@ -1,0 +1,13 @@
+{
+  "name": "03-file-renamer",
+  "version": "1.0.0",
+  "description": "批量文件重命名器 - 支持前缀/后缀/正则/大小写转换",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "solution": "node src/solution.js"
+  },
+  "keywords": ["rename", "batch", "files"],
+  "license": "MIT"
+}

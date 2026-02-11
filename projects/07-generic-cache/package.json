@@ -1,0 +1,14 @@
+{
+  "name": "07-generic-cache",
+  "version": "1.0.0",
+  "description": "通用数据缓存模块 —— 泛型实战项目",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "solution": "tsx src/solution.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0"
+  }
+}

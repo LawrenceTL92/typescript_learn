@@ -1,0 +1,14 @@
+{
+  "name": "09-typed-event-emitter",
+  "version": "1.0.0",
+  "description": "类型安全的事件发射器 —— 条件类型和映射类型实战项目",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "solution": "tsx src/solution.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0"
+  }
+}

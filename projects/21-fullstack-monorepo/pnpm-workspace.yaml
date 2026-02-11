@@ -1,0 +1,5 @@
+# pnpm workspace 配置
+# 定义 Monorepo 中包含的子包路径
+# 类似 Maven 父 POM 中的 <modules> 配置
+packages:
+  - 'packages/*'

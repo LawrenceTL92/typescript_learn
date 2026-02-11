@@ -1,0 +1,43 @@
+# Docker Compose 配置
+# 一键启动前后端服务
+# 使用: docker compose up --build
+
+services:
+  # ===== 后端 API 服务 =====
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - DATABASE_URL=file:/data/notes.db
+      - JWT_SECRET=${JWT_SECRET:-change-this-in-production}
+    volumes:
+      - api-data:/data    # 持久化数据库
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "http://localhost:3000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  # ===== 前端 Web 服务 =====
+  # 使用 Nginx 提供构建好的静态文件
+  web:
+    build:
+      context: .
+      dockerfile: packages/web/Dockerfile
+    ports:
+      - "80:80"
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+
+# 持久化存储
+volumes:
+  api-data:
+    driver: local

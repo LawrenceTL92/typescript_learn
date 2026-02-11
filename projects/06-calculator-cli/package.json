@@ -1,0 +1,16 @@
+{
+  "name": "06-calculator-cli",
+  "version": "1.0.0",
+  "description": "简易计算器 CLI - TypeScript 联合类型与类型收窄练习",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "solution": "tsx src/solution.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0"
+  }
+}

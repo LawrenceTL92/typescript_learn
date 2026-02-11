@@ -1,0 +1,14 @@
+{
+  "name": "08-object-diff",
+  "version": "1.0.0",
+  "description": "对象 diff 工具 —— 工具类型实战项目",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "solution": "tsx src/solution.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0"
+  }
+}

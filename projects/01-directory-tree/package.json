@@ -1,0 +1,13 @@
+{
+  "name": "01-directory-tree",
+  "version": "1.0.0",
+  "description": "目录树生成器 - 类似 Unix tree 命令",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "solution": "node src/solution.js"
+  },
+  "keywords": ["tree", "directory", "filesystem"],
+  "license": "MIT"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "05-cli-args-parser",
+  "version": "1.0.0",
+  "description": "命令行参数解析器 - TypeScript 函数与对象类型练习",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "solution": "tsx src/solution.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0"
+  }
+}

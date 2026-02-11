@@ -1,0 +1,13 @@
+{
+  "name": "02-json-merger",
+  "version": "1.0.0",
+  "description": "JSON 配置合并工具 - 支持深度合并和数组策略",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "solution": "node src/solution.js"
+  },
+  "keywords": ["json", "merge", "config"],
+  "license": "MIT"
+}

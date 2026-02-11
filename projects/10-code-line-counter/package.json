@@ -1,0 +1,16 @@
+{
+  "name": "10-code-line-counter",
+  "version": "1.0.0",
+  "description": "代码行数统计工具 — 按文件类型统计代码行数、空行数、注释行数",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "solution": "tsx src/solution.ts",
+    "dev": "tsx watch src/index.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.6.0"
+  }
+}
